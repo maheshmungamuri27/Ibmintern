@@ -1,0 +1,73 @@
+{
+  "name": "AI-Powered Nutrition Agent",
+  "version": "1.0.0",
+  "description": "An intelligent multi-agent Nutrition Agent built using LangFlow, IBM watsonx.ai, and IBM Granite Models to provide personalized, real-time dietary guidance.",
+  "domain": "Healthcare / Nutrition",
+  "project_type": "Agentic AI Application",
+  "submission": {
+    "program": "IBM University Engagement – Eduenat Foundation",
+    "theme": "Exploring the Power of Agentic AI with IBM Granite and LangFlow"
+  },
+  "tech_stack": {
+    "ai_platform": "IBM watsonx.ai",
+    "orchestration": "LangFlow",
+    "model": "Granite-4.0-8B-Instruct",
+    "retrieval": "RAG (Retrieval-Augmented Generation)",
+    "vector_database": "IBM watsonx Vector Store",
+    "frontend": "Streamlit / React",
+    "data_sources": ["USDA Nutritional Database", "WHO Health Datasets"]
+  },
+  "agents": [
+    {
+      "name": "Nutrition Knowledge Agent",
+      "role": "Retrieves and summarizes nutritional information using RAG"
+    },
+    {
+      "name": "Diet Recommendation Agent",
+      "role": "Generates personalized meal plans based on user inputs"
+    },
+    {
+      "name": "Health Advisory Agent",
+      "role": "Provides preventive health suggestions and disease-specific diets"
+    },
+    {
+      "name": "Food Log & Feedback Agent",
+      "role": "Logs meals via text/voice/image and delivers nutritional analysis"
+    }
+  ],
+  "langflow_components": [
+    "Chat Input",
+    "IBM watsonx AI Agent",
+    "Granite-4.0-8B-Instruct Model",
+    "Chat Output",
+    "File Component"
+  ],
+  "token_usage": 11761,
+  "features": [
+    "Personalized Diet Plans",
+    "Food Data RAG Retrieval",
+    "Diet Tracking & Feedback",
+    "Preventive Health Focus",
+    "Multi-Agent System",
+    "Visualization Dashboard",
+    "Multi-Modal Input (text, voice, image)"
+  ],
+  "future_scope": [
+    "Integration with Wearables & Health Devices",
+    "AI-Powered Voice Assistant & Multilingual Support"
+  ],
+  "scripts": {
+    "start": "streamlit run app.py",
+    "install": "pip install -r requirements.txt"
+  },
+  "requirements": [
+    "langflow",
+    "ibm-watsonx-ai",
+    "streamlit",
+    "langchain",
+    "chromadb",
+    "sentence-transformers",
+    "pandas",
+    "requests"
+  ]
+}
